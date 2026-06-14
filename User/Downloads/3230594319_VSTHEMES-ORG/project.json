@@ -1,0 +1,25 @@
+{
+	"contentrating" : "Everyone",
+	"description" : "Smoke Girl 1\nArt by: https://twitter.com/yessirSupra",
+	"file" : "scene.json",
+	"general" : 
+	{
+		"properties" : 
+		{
+			"schemecolor" : 
+			{
+				"order" : 0,
+				"text" : "ui_browse_properties_scheme_color",
+				"type" : "color",
+				"value" : "0.45882 0.45490 0.44314"
+			}
+		}
+	},
+	"preview" : "preview.jpg",
+	"ratingsex" : "none",
+	"ratingviolence" : "none",
+	"tags" : [ "Unspecified" ],
+	"title" : "smoke girl 1",
+	"type" : "scene",
+	"version" : 0
+}
